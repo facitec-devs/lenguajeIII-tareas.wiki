@@ -1,5 +1,5 @@
 # Requisitos de la Empresa Salazar
-### El Gerente general de la Empresa solicita sus servicios de programacion para automatizar las tareas de sus funcionarios, en conversacion con el analista encargado del Sistema se ha enumerado los siguientes requisitos que seran enconmendado al programador.
+El Gerente general de la Empresa solicita sus servicios de programacion para automatizar las tareas de sus funcionarios, en conversacion con el analista encargado del Sistema se ha enumerado los siguientes requisitos que seran enconmendado al programador.
 
 ***
 ### Parametros Generales
