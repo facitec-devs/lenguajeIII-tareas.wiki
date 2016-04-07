@@ -1,5 +1,7 @@
 # Requisitos de la Empresa Salazar
 ### El Gerente general de la Empresa solicita sus servicios de programacion para automatizar las tareas de sus funcionarios, en conversacion con el analista encargado del Sistema se ha enumerado los siguientes requisitos que seran enconmendado al programador.
+***
+
 
 1. Crear una Base de Datos llamado **bd_tareas**, para ello se utilizara el motor de Base de Datos PostgreSQL
 2. Realizar el modelado de la tabla **tareas** con los siguientes datos (codigo, nombre, descripcion, prioridad, estado), la prioridad va del 1 al 5, siendo el valor 5 una prioridad alta.
